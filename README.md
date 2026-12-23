@@ -1,7 +1,7 @@
 # Assignment 2: Personal Portfolio Management System (Express.js)
 
 - **Student:** Allazhar Aldongarov
-- **Group:** `[YOUR GROUP]`
+- **Group:** `SE-2513`
 
 ---
 
